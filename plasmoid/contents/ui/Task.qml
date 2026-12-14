@@ -24,10 +24,10 @@ Item {
 
     // Layout
     property bool vertical: false
-    property int panelLocation: 4  // PlasmaCore.Types: LeftEdge=5, TopEdge=2, RightEdge=6, BottomEdge=4
+    property int panelLocation: 4  // PlasmaCore.Types: LeftEdge=5, TopEdge=3, RightEdge=6, BottomEdge=4
     readonly property bool panelOnLeft: panelLocation === 5
     readonly property bool panelOnRight: panelLocation === 6
-    readonly property bool panelOnTop: panelLocation === 2
+    readonly property bool panelOnTop: panelLocation === 3
     readonly property bool panelOnBottom: panelLocation === 4
 
     // Task properties
